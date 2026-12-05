@@ -1,7 +1,7 @@
 langchain
 langchain-openai
 python-dotenv 
-flask
+flask 
 flask-cors
 python-dotenv
 requests
