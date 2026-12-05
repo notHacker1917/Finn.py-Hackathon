@@ -1,5 +1,5 @@
 # Format: Source Name | RSS URL | Category
-ScaffMag | https://scaffmag.com/feed/ | Formwork & Scaffolding
+ScaffMag | https://scaffmag.com/feed/ | Formwork & Scaffolding 
 ULMA Construction DE | https://www.ulmaconstruction.de/de-de/ulma/aktuelles/aggregator/RSS | Industry Platforms 
 Layher NA | https://layherna.com/feed/ | Industry Platforms
 Construction Index | https://www.theconstructionindex.co.uk/feeds/news.xml | General Construction News
