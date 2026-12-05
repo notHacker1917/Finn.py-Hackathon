@@ -1,7 +1,7 @@
 from dotenv import load_dotenv
 from langchain_openai import ChatOpenAI
 import os
-
+ 
 load_dotenv() 
  
 llm = ChatOpenAI(
