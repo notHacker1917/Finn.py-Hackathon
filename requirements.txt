@@ -3,7 +3,7 @@ langchain-openai
 python-dotenv 
 flask 
 flask-cors
-python-dotenv
+python-dotenv 
 requests
 trafilatura 
 beautifulsoup4
