@@ -4,7 +4,7 @@ import os
  
 load_dotenv()  
   
-llm = ChatOpenAI(
+llm = ChatOpenAI( 
     model=os.getenv("STACKIT_MODEL_SERVING_MODEL"), 
     base_url=os.getenv("STACKIT_MODEL_SERVING_BASE_URL"),
     api_key=os.getenv("STACKIT_MODEL_SERVING_AUTH_TOKEN"),
