@@ -7,7 +7,7 @@ python-dotenv
 requests
 trafilatura  
 beautifulsoup4 
-feedparser
+feedparser 
 apscheduler 
 
 qdrant-client
